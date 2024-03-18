@@ -19,9 +19,9 @@ The main profile screen displays a list of all your existing profiles. Here's ho
 * **Opening a Profile:** Simply tap on a profile name from the list to open it. This will load the selected profile's specific course and grade data, allowing you to manage its academic information.
 * **Selecting a Profile (for Editing/Deleting):** To edit or delete a profile, locate it on the list and press down on its name for a longer duration (long press). This will select the profile for further actions.
 
-### Profile Actions
+## Profile Actions
 
-Once you've created a profile or selected an existing one using a long press, you'll gain access to three primary actions through a button bar located at the bottom of the screen:
+If you select an existing one using a long press, you'll gain access to some primary actions through a button bar located at the bottom of the screen:
 
 * **Edit:** Selecting the "Edit" button allows you to modify the name of the currently selected profile. This provides a way to keep your profiles organized and easily identifiable.
-* **Delete:** The "Delete" button permanently removes the selected profile from your list. This action is irreversible, so ensure you want to delete the profile before confirming.
+* **Delete:** The "Delete" button permanently removes the selected profile from your list. This action is irreversible, and will ask for confirmation, so ensure you want to delete the profile before confirming.
